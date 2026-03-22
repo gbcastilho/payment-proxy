@@ -82,3 +82,5 @@ Currently, the maximum number of requests that each queue can store is hard-code
 - **Processed**:  Number of successfully processed requests.
 - **Avarage Response Time**: The average time taken to process a request since its arrival.
 - **Throughput**: Number of requests processed per second.
+
+Built with ❤️ by **@gbcastilho**.
